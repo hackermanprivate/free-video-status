@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01 05:19 UTC",
+ "checked": "2026-12-02 05:23 UTC",
  "rows": [
   {
    "service": "[Wan-AI/Wan2.2-T2V-A14B](https://huggingface.co/spaces/Wan-AI/Wan2.2-T2V-A14B)",
@@ -41,7 +41,7 @@
    "service": "Pollinations text",
    "kind": "HTTP endpoint",
    "state": "up",
-   "detail": "free, no key \u00b7 0.0s"
+   "detail": "free, no key \u00b7 0.1s"
   },
   {
    "service": "Hugging Face API",
@@ -53,7 +53,7 @@
    "service": "Gemini API",
    "kind": "HTTP endpoint",
    "state": "up",
-   "detail": "reachable, key needed (http 403) \u00b7 0.1s"
+   "detail": "reachable, key needed (http 403) \u00b7 0.0s"
   },
   {
    "service": "Replicate API",
@@ -65,7 +65,7 @@
    "service": "fal API",
    "kind": "HTTP endpoint",
    "state": "up",
-   "detail": "reachable, key needed (http 401) \u00b7 0.3s"
+   "detail": "reachable, key needed (http 401) \u00b7 0.4s"
   },
   {
    "service": "OpenAI API",
